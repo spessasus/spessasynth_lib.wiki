@@ -1,0 +1,23 @@
+# spessasynth_lib Wiki
+- [Home](Home)
+# spessasynth_lib Documentation
+### [Basic usage](Getting-Started)
+### [Synthetizer](Synthetizer-Class)
+- [Event Handler](Synth-Event-Handler)
+- [SoundFont Manager](SoundFont-Manager)
+- [Key Modifier Manager](Key-Modifier-Manager)
+### [Importing the worklet](Importing-The-Worklet)
+### [Sequencer](Sequencer-Class)
+
+### [All NPM exports](All-NPM-Exports)
+
+
+### Web MIDI
+- [Web MIDI API](Web-MIDI-API)
+- [Web MIDI Link](Web-MIDI-Link)
+
+### [Managing the console output](Logging)
+
+# Info
+### [spessasynth_core documentation](https://github.com/spessasus/spessasynth_core/wiki)
+
