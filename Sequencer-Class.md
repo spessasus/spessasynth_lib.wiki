@@ -1,5 +1,7 @@
 # Sequencer Class
-This is the module that plays the [parsed MIDI files](MIDI-Class) using the [`Synthetizer` class](../../spessasynth_lib/spessasynth_lib.wiki/Synthetizer-Class.md).
+This is the module
+that plays MIDI sequences
+using the [`Synthetizer` class](../../spessasynth_lib/spessasynth_lib.wiki/Synthetizer-Class.md).
 
 > [!TIP]
 > If you encounter any errors in this documentation, please **open an issue!**
@@ -287,7 +289,9 @@ sequencer.preservePlaybackState = true; // now the song will stay paused when se
 
 ### Song Info
 #### midiData
-The data of the current sequence. Essentially [`MIDI`](MIDI-Class) except for the `tracks` property (the song data).
+The data of the current sequence.
+Essentially [`MIDI`](https://github.com/spessasus/spessasynth_core/wiki/MIDI-Class) except for the `tracks` property
+(the song data).
 ```js
 console.log(`This song is named "${sequencer.midiData.midiName}"`);
 ```
@@ -338,8 +342,8 @@ sequencer.onTextEvent = (messageData, messageType, lyricsIndex) => {
 ```
 Parameters:
 - messageData - `Uint8Array`, the message's data (excluding the statusByte).
-- messageType - the [Status byte of the meta message](https://www.recordingblogs.com/wiki/midi-meta-messages) 
-useful for derermining if the message is lyrics, or something else.
+- messageType - the [Status byte of the meta-message](https://www.recordingblogs.com/wiki/midi-meta-messages) 
+useful for determining if the message is lyrics, or something else.
 - lyricsIndex - `number`, the index of the lyrics in the song (`midiData.lyrics` array).
 If the event is not lyrics, it will be -1.
 

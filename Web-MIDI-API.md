@@ -21,7 +21,7 @@ The MIDI inputs as [MIDIInputMap](https://developer.mozilla.org/en-US/docs/Web/A
 The MIDI outputs as [MIDIOutputMap](https://developer.mozilla.org/en-US/docs/Web/API/MIDIOutputMap).
 
 ## Methods
-### createMIDIDevicHandler
+### createMIDIDeviceHandler
 Initializes the connection to physical MIDI Devices.
 
 ```js

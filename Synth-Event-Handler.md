@@ -167,7 +167,8 @@ For example, if CC#1 was locked to 64,
  after `allcontrollerreset` a `controllerchange` event will be called with `controllerNumber` 1 and `controllerValue` 64.
 
 ### `programchange`
-This event is triggered when a program is changed on any channel (usually MIDI program change, though [Some SysExes can change it too](MIDI-Implementation#xg-part-setup)).
+This event is triggered when a program is changed on any channel (usually MIDI program change,
+though [Some SysExes can change it too](https://github.com/spessasus/spessasynth_core/wiki/MIDI-Implementation#xg-part-setup)).
 It is also called when receiving a system reset message.
 
 #### Parameters
@@ -207,7 +208,8 @@ None.
 
 ### `newchannel`
 This event is triggered when a new channel is added to the synthesizer. 
-Either manually, or when the sequencer detects a [Multi-Port MIDI file.](About-Multi-Port)
+Either manually,
+or when the sequencer detects a [Multi-Port MIDI file.](https://github.com/spessasus/spessasynth_core/wiki/About-Multi-Port)
 
 #### Parameters
 None.

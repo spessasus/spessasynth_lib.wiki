@@ -4,7 +4,7 @@ This is the main module that generates the sound.
 
 *Yes, it's spelled **"Synthetizer"** and not **"Synthesizer"** here.*
 
-[**MIDI implementation chart**](MIDI-Implementation)
+[**MIDI implementation chart**](https://github.com/spessasus/spessasynth_core/wiki/MIDI-Implementation)
 
 > [!TIP]
 > If you encounter any errors in this documentation, please **open an issue!**
@@ -68,7 +68,7 @@ This is the main module that generates the sound.
 * [Managers And Modes](#managers-and-modes)
   * [Synth Event Handler](#synth-event-handler)
   * [SoundFont Manager](#soundfont-manager)
-  * [Key Modifer Manager](#key-modifer-manager)
+  * [Key Modifier Manager](#key-modifier-manager)
   * [One output mode](#one-output-mode)
     * [Example usage](#example-usage)
 <!-- TOC -->
@@ -99,7 +99,7 @@ const synth = new Synthetizer(
 Useful
   when [rendering audio to file](Getting-Started#render-audio-to-file)
 - startRenderingData - `object`, used for rendering to file. It's formatted as follows:
-  - parsedMIDI: a [`MIDI` class](MIDI-Class) instance. The synthesizer will immediately start rendering it if specified
+  - parsedMIDI: the same type as [passed in loadNewSongList](Sequencer-Class#loadnewsonglist), but singular. The synthesizer will immediately start rendering it if specified
   - snapshot: a [`SynthesizerSnapshot`](#getsynthesizersnapshot) object, a copy of controllers from another synthesizer
     instance.
     If specified, synth will copy this configuration.
@@ -343,7 +343,7 @@ send a system exclusive for channel 0 and specify the channel offset to be 16.
 - eventOptions - refer to [event options](#event-options). It can be undefined.
 
 > [!TIP]
-> Refer to [MIDI Implementation](MIDI-Implementation#supported-system-exclusives) for the list of supported System Exclusives.
+> Refer to [MIDI Implementation](https://github.com/spessasus/spessasynth_core/wiki/MIDI-Implementation#supported-system-exclusives) for the list of supported System Exclusives.
 
 **Example:**
 ```js
@@ -390,7 +390,8 @@ synth.controllerChange(channel, controllerNumber, controllerValue, eventOptions)
 - channel - the MIDI channel to use. It usually ranges from 0 to 15, but it depends on the channel count.
 - controllerNumber - the MIDI CC number of the controller to change.
 Refer
-  to [this table](MIDI-Implementation#default-supported-controllers) for the list of controllers supported by default.
+  to [this table](https://github.com/spessasus/spessasynth_core/wiki/MIDI-Implementation#default-supported-controllers) for the list of controllers
+  supported by default.
 - controllerValue - the value to set the given controller to. Ranges from 0 to 127.
 - eventOptions - refer to [event options](#event-options). It can be undefined.
 
@@ -812,7 +813,7 @@ Below are the additional managers for the synthesizer.
 
 ## [Synth Event Handler](Synth-Event-Handler)
 ## [SoundFont Manager](SoundFont-Manager)
-## [Key Modifer Manager](Key-Modifier-Manager)
+## [Key Modifier Manager](Key-Modifier-Manager)
 
 ## One output mode
 

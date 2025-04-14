@@ -10,7 +10,7 @@ The npm package works slightly differently than the standard installation.
 ## The problem
 The library contains a lot of other functionality than just the synthesizer,
 which probably most people are going to use.
-This is wasted bandwith.
+This is wasted bandwidth.
 
 This is a problem because it will be bundled by default when using bundlers such as webpack.
 
