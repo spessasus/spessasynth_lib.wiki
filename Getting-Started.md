@@ -2,8 +2,6 @@
 > [!TIP]
 > If you encounter any errors in this documentation, please **open an issue!**
 
-> [!TIP]
-> It is recommended to obtain `spessasynth_lib` via `git` rather than releases as it usually has the latest bugfixes. (and bugs ;)
 
 ## Table of Contents
 <!-- TOC -->
@@ -35,9 +33,6 @@
 <!-- TOC -->
 
 ## Installation
-To use the program as a library, copy the `spessasynth_lib` folder to your desired destination.
-
-Or use the npm package
 ```shell
 npm install --save spessasynth_lib
 ```
@@ -68,7 +63,7 @@ Make sure to replace `/path/to/worklet/` with one of the paths described [here](
 > These examples assume that you've copied the spessasynth_lib folder, rather than the npm package.
 
 ## Simple MIDI player demo
-### [See this demo live](https://spessasus.github.io/SpessaSynth/examples/simple_demo.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/simple_demo.html)
 This demo demonstrates how to quickly set up a synthesizer and a sequencer to play a MIDI file.
 
 The demo uses two classes:
@@ -128,7 +123,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 It's that simple!
 
 ## A more advanced demo
-### [See this demo live](https://spessasus.github.io/SpessaSynth/examples/advanced_demo.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/advanced_demo.html)
 The code above is very basic, it only allows uploading a midi file.
 We can add more features such as play/pause and time controls to our player without much effort.
 
@@ -273,7 +268,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 ```
 
 ## Simple piano
-### [See this demo live](https://spessasus.github.io/SpessaSynth/examples/piano.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/piano.html)
 
 This example creates a simple piano to be played with the mouse.
 It also allows uploading a soundfont instead of using a built-in one.
@@ -361,7 +356,7 @@ document.getElementById("soundfont_input").onchange = async e =>
 ```
 
 ## Adding visualizations
-### [See this demo live](https://spessasus.github.io/SpessaSynth/examples/visualizer.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/visualizer.html)
 Let's spice up our demo a bit!
 This is a _very_ simplified version of the web app visualization,
 but feel free to expand upon it to create something amazing!
@@ -565,7 +560,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 Quite cool, isn't it?
 
 ## Render audio to file
-### [See this demo live](https://spessasus.github.io/SpessaSynth/examples/offline_audio.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/offline_audio.html)
 Let's make use of SpessaSynth 3.0. It allows us to render an audio file to a file!
 #### offline_audio.html
 Nothing new here.
