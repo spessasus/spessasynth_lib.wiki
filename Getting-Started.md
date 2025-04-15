@@ -57,10 +57,10 @@ Make sure to replace `/path/to/worklet/` with one of the paths described [here](
 # Examples
 
 > [!IMPORTANT]
-> These examples assume that you have a soundfont named `soundfont.sf2` in the same folder as the .js file.
+> These examples point to a random soundfont path. Make sure that your path is correct!
 
 > [!NOTE]
-> These examples assume that you've copied the spessasynth_lib folder, rather than the npm package.
+> These examples omit the import statements.
 
 ## Simple MIDI player demo
 ### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/simple_demo.html)
@@ -92,7 +92,6 @@ What the script does:
    
 
 ```js
-
 // load the soundfont (your path may vary)
 fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 {
@@ -111,7 +110,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
         const midiFile = await (event.target.files[0].arrayBuffer());                        // get the file and convert to ArrayBuffer
         const context = new AudioContext();                                     // create an audioContext
         await context.audioWorklet.addModule(new URL(
-            "../src/spessasynth_lib/" + WORKLET_URL_ABSOLUTE,
+            "PATH TO YOUR WORKLET",
             import.meta.url
         )); // add the worklet
         const synth = new Synthetizer(context.destination, soundFontArrayBuffer); // create the synthetizer
@@ -162,7 +161,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
     
     // create the context and add audio worklet
     const context = new AudioContext();
-    await context.audioWorklet.addModule(new URL("../src/spessasynth_lib/" + WORKLET_URL_ABSOLUTE, import.meta.url));
+    await context.audioWorklet.addModule(new URL("PATH TO YOUR WORKLET", import.meta.url));
     const synth = new Synthetizer(context.destination, soundFontBuffer);     // create the synthetizer
     let seq;
     
@@ -281,7 +280,7 @@ document.getElementById("soundfont_input").onchange = async e =>
     const soundFontBuffer = await file.arrayBuffer(); // convert to array buffer,
     // create the context and add audio worklet
     const context = new AudioContext();
-    await context.audioWorklet.addModule(new URL("../src/spessasynth_lib/" + WORKLET_URL_ABSOLUTE, import.meta.url));
+    await context.audioWorklet.addModule(new URL("PATH TO YOUR WORKLET", import.meta.url));
     const synth = new Synthetizer(context.destination, soundFontBuffer);     // create the synthesizer
     await synth.isReady;
     // create a 36-key piano
@@ -387,7 +386,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
     
     // create the context and add audio worklet
     const context = new AudioContext();
-    await context.audioWorklet.addModule(new URL("../src/spessasynth_lib/" + WORKLET_URL_ABSOLUTE, import.meta.url));
+    await context.audioWorklet.addModule(new URL("PATH TO YOUR WORKLET", import.meta.url));
     const synth = new Synthetizer(context.destination, soundFontArrayBuffer);     // create the synthetizer
     let seq;
     
@@ -550,7 +549,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
         });
         // add the worklet
         await context.audioWorklet.addModule(new URL(
-            "../src/spessasynth_lib/" + WORKLET_URL_ABSOLUTE,
+            "PATH TO YOUR WORKLET",
             import.meta.url
         ));
         
