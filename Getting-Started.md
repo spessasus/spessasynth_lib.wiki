@@ -63,7 +63,7 @@ Make sure to replace `/path/to/worklet/` with one of the paths described [here](
 > These examples assume that you've copied the spessasynth_lib folder, rather than the npm package.
 
 ## Simple MIDI player demo
-### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/simple_demo.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/simple_demo.html)
 This demo demonstrates how to quickly set up a synthesizer and a sequencer to play a MIDI file.
 
 The demo uses two classes:
@@ -123,45 +123,25 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 It's that simple!
 
 ## A more advanced demo
-### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/advanced_demo.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/advanced_demo.html)
 The code above is very basic, it only allows uploading a midi file.
 We can add more features such as play/pause and time controls to our player without much effort.
 
 Let's add some control buttons:
 #### advanced_demo.html
 ```html
-<!DOCTYPE html>
-<html lang='en'>
-<head>
-    <meta charset='UTF-8'>
-    <meta content='width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0'
-          name='viewport'>
-    <meta content='ie=edge' http-equiv='X-UA-Compatible'>
-    <title>SpessaSynth advanced example</title>
-    <link href='../src/website/favicon.ico' rel='icon'>
-    <link href='examples.css' rel='stylesheet'>
-</head>
-<body>
-<h1>spessasynth_lib example: advanced demo</h1>
-<a href='https://spessasus.github.io/SpessaSynth'>Main page</a>
-<a href='https://github.com/spessasus/SpessaSynth/wiki/'>Documentation</a>
+<p id='message'>Please wait for the soundFont to load.</p>
+<input accept='.mid, .rmi, .xmf, .mxmf' id='midi_input' multiple type='file'>
+<br><br>
+<input id='progress' max='1000' min='0' type='range' value='0'>
+<br>
 
-<div class='example_content'>
-    <p id='message'>Please wait for the soundFont to load.</p>
-    <input accept='.mid, .rmi, .xmf, .mxmf' id='midi_input' multiple type='file'>
-    <br><br>
-    <input id='progress' max='1000' min='0' type='range' value='0'>
-    <br>
+<button id='previous'>Previous song</button>
+<button id='pause'>Pause</button>
+<button id='next'>Next song</button>
 
-    <button id='previous'>Previous song</button>
-    <button id='pause'>Pause</button>
-    <button id='next'>Next song</button>
-
-    <!-- note the type="module" -->
-    <script src='advanced_demo.js' type='module'></script>
-</div>
-</body>
-</html>
+<!-- note the type="module" -->
+<script src='advanced_demo.js' type='module'></script>
 ```
 
 Now we need to add functionality to those buttons:
@@ -268,7 +248,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 ```
 
 ## Simple piano
-### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/piano.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/piano.html)
 
 This example creates a simple piano to be played with the mouse.
 It also allows uploading a soundfont instead of using a built-in one.
@@ -276,34 +256,14 @@ It also allows uploading a soundfont instead of using a built-in one.
 #### piano.html
 We need to add an input for uploading the soundfont and the table for our piano.
 ```html
-<!DOCTYPE html>
-<html lang='en'>
-<head>
-    <meta charset='UTF-8'>
-    <meta content='width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0'
-          name='viewport'>
-    <meta content='ie=edge' http-equiv='X-UA-Compatible'>
-    <link href='../src/website/favicon.ico' rel='icon'>
-    <link href='examples.css' rel='stylesheet'>
-    <title>SpessaSynth piano example</title>
-</head>
-<body>
-<h1>spessasynth_lib example: piano</h1>
-<a href='https://spessasus.github.io/SpessaSynth'>Main page</a>
-<a href='https://github.com/spessasus/SpessaSynth/wiki/'>Documentation</a>
-
-<div class='example_content'>
-    <label for='soundfont_input'>Upload the soundfont.</label>
-    <input accept='.sf2, .sf3, .dls' id='soundfont_input' type='file'>
-    <table>
-        <tr id='piano'>
-        </tr>
-    </table>
-    <!-- note the type="module" -->
-    <script src='piano.js' type='module'></script>
-</div>
-</body>
-</html>
+<label for='soundfont_input'>Upload the soundfont.</label>
+<input accept='.sf2, .sf3, .dls' id='soundfont_input' type='file'>
+  <table>
+      <tr id='piano'>
+      </tr>
+  </table>
+  <!-- note the type="module" -->
+  <script src='piano.js' type='module'></script>
 ```
 #### piano.js
 We create a 36-key keyboard and add pointer events to it
@@ -356,7 +316,7 @@ document.getElementById("soundfont_input").onchange = async e =>
 ```
 
 ## Adding visualizations
-### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/visualizer.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/visualizer.html)
 Let's spice up our demo a bit!
 This is a _very_ simplified version of the web app visualization,
 but feel free to expand upon it to create something amazing!
@@ -364,38 +324,18 @@ but feel free to expand upon it to create something amazing!
 #### visualizer.html
 We need to add the canvas and our "keyboard"
 ```html
-<!DOCTYPE html>
-<html lang='en'>
-<head>
-    <meta charset='UTF-8'>
-    <meta name='viewport'
-          content='width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0'>
-    <meta http-equiv='X-UA-Compatible' content='ie=edge'>
-    <link rel='icon' href='../src/website/favicon.ico'>
-    <title>SpessaSynth visualization example</title>
-    <link rel='stylesheet' href='examples.css'>
-</head>
-<body>
-<h1>spessasynth_lib example: visualizations</h1>
-<a href='https://spessasus.github.io/SpessaSynth'>Main page</a>
-<a href='https://github.com/spessasus/SpessaSynth/wiki/'>Documentation</a>
+<p id="message">Please wait for the soundFont to load.</p>
+<input type="file" id="midi_input" multiple accept=".mid, .rmi, .xmf, .mxmf">
+<br><br>
+<canvas id="canvas" width="1000" height="500"></canvas>
+<table>
+    <tbody>
+    <tr id="keyboard"></tr>
+    </tbody>
+</table>
 
-<div class='example_content'>
-    <p id="message">Please wait for the soundFont to load.</p>
-    <input type="file" id="midi_input" multiple accept=".mid, .rmi, .xmf, .mxmf">
-    <br><br>
-    <canvas id="canvas" width="1000" height="500"></canvas>
-    <table>
-        <tbody>
-        <tr id="keyboard"></tr>
-        </tbody>
-    </table>
-
-    <!-- note the type="module" -->
-    <script src='visualizer.js' type="module"></script>
-</div>
-</body>
-</html>
+<!-- note the type="module" -->
+<script src='visualizer.js' type="module"></script>
 ```
 
 #### visualizer.js
@@ -560,37 +500,17 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 Quite cool, isn't it?
 
 ## Render audio to file
-### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/dist/offline_audio.html)
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/offline_audio.html)
 Let's make use of SpessaSynth 3.0. It allows us to render an audio file to a file!
 #### offline_audio.html
 Nothing new here.
 ```html
-<!DOCTYPE html>
-<html lang='en'>
-<head>
-    <meta charset='UTF-8'>
-    <meta content='width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0'
-          name='viewport'>
-    <meta content='ie=edge' http-equiv='X-UA-Compatible'>
-    <link href='../src/website/favicon.ico' rel='icon'>
-    <title>SpessaSynth render audio to file example</title>
-    <link href='examples.css' rel='stylesheet'>
-</head>
-<body>
-<h1>spessasynth_lib example: audio rendering</h1>
-<a href='https://spessasus.github.io/SpessaSynth'>Main page</a>
-<a href='https://github.com/spessasus/SpessaSynth/wiki/'>Documentation</a>
+<p id='message'>Please wait for the soundFont to load.</p>
+<input accept='.rmi, .mid' id='midi_input' type='file'>
+<br><br>
 
-<div class='example_content'>
-    <p id='message'>Please wait for the soundFont to load.</p>
-    <input accept='.rmi, .mid' id='midi_input' type='file'>
-    <br><br>
-
-    <!-- note the type="module" -->
-    <script src='offline_audio.js' type='module'></script>
-</div>
-</body>
-</html>
+<!-- note the type="module" -->
+<script src='offline_audio.js' type='module'></script>
 ```
 
 #### offline_audio.js
