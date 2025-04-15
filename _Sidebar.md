@@ -6,6 +6,7 @@
 - [Event Handler](Synth-Event-Handler)
 - [SoundFont Manager](SoundFont-Manager)
 - [Key Modifier Manager](Key-Modifier-Manager)
+### [Working with browsers](Working-With-Browsers)
 ### [Importing the worklet](Importing-The-Worklet)
 ### [Sequencer](Sequencer-Class)
 

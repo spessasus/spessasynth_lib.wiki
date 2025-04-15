@@ -62,6 +62,9 @@ Make sure to replace `/path/to/worklet/` with one of the paths described [here](
 > [!NOTE]
 > These examples omit the import statements.
 
+> [!CAUTION]
+> [You need to compile the code before running it](Working-With-Browsers)
+
 ## Simple MIDI player demo
 ### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/simple_demo.html)
 This demo demonstrates how to quickly set up a synthesizer and a sequencer to play a MIDI file.
