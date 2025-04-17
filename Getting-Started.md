@@ -52,7 +52,7 @@ const synth = new Synthetizer(outputNode, soundFontBuffer);
 Make sure to replace `/path/to/worklet/` with one of the paths described [here](Importing-The-Worklet).
 
 > [!TIP]
-> Using the npm package? Make sure you've read [this](Npm-Size-Reduction)
+> Make sure you've read [this](Npm-Size-Reduction)
 
 # Examples
 
@@ -63,7 +63,10 @@ Make sure to replace `/path/to/worklet/` with one of the paths described [here](
 > These examples omit the import statements.
 
 > [!CAUTION]
-> [You need to compile the code before running it](Working-With-Browsers)
+> These examples have custom build-scripts, [compiling the code as described here](Working-With-Browsers)
+> won't work with them.
+> See
+> [building the examples](https://github.com/spessasus/spessasynth_lib/tree/master/examples/README.md) for more info.
 
 ## Simple MIDI player demo
 ### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/simple_demo.html)

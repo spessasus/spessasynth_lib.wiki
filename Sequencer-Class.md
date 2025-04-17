@@ -53,7 +53,7 @@ using the [`Synthetizer` class](../../spessasynth_lib/spessasynth_lib.wiki/Synth
 
 
 > [!IMPORTANT]
-> Using the npm package? Make sure you've read [this](../../spessasynth_lib/spessasynth_lib.wiki/Npm-Size-Reduction.md)
+> Make sure you've read [this](Npm-Size-Reduction)
 
 ## Initialization
 ```js

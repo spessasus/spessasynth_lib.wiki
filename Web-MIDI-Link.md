@@ -3,7 +3,7 @@ This simple module adds [Web MIDI Link](https://www.g200kg.com/en/docs/webmidili
 
 
 > [!TIP]
-> Using the npm package? Make sure you've read [this](Npm-Size-Reduction)
+> Make sure you've read [this](Npm-Size-Reduction)
 
 ## Initialization
 ```js

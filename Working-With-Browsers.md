@@ -6,10 +6,15 @@ Since `spessasynth_lib` is a npm package, you need to do two things to make it w
 
 ## Copying the processor
 Well, that's straightforward.
-Copy the `worklet_processor.min.js` to the destination where the browsers can see it.
+Copy the `worklet_processor.min.js` from `spessasynth_lib/synthetizer/worklet_processor.min.js` to the destination
+where the browsers can see it.
 Make sure that the path set in `audioWorklet.addModule()` works correctly in the minified file!
 
 ## Bundling the code
+
+> [!TIP]
+> If you've worked with bundlers before, you can omit reading this.
+
 For that, you will need a bundler like `webpack` or `esbuild`. For simplicity, I recommend the latter.
 ```shell
 npm install esbuild -D

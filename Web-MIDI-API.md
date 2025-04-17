@@ -6,7 +6,7 @@ to it and back using `MIDIDeviceHandler`.
 > If you encounter any errors in this documentation, please **open an issue!**
 
 > [!TIP]
-> Using the npm package? Make sure you've read [this](Npm-Size-Reduction)
+> Make sure you've read [this](Npm-Size-Reduction)
 
 ## Initialization
 ```js

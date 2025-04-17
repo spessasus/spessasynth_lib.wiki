@@ -75,7 +75,7 @@ This is the main module that generates the sound.
 
 
 > [!TIP]
-> Using the npm package? Make sure you've read [this](Npm-Size-Reduction)
+> Make sure you've read [this](Npm-Size-Reduction)
 
 # Initialization
 
