@@ -10,6 +10,29 @@ Copy the `worklet_processor.min.js` from `spessasynth_lib/synthetizer/worklet_pr
 where the browsers can see it.
 Make sure that the path set in `audioWorklet.addModule()` works correctly in the minified file!
 
+### Automation
+For example, you can make a basic script for building the project:
+
+**build.sh**
+```shell
+# copy the worklet
+cp node_modules/spessasynth_lib/synthetizer/worklet_processor.min.js --outfile=public/worklet_processor.min.js
+
+esbuild --bundle --minify --sourcemap=linked --platform=browser index.js --outfile=index.min.js
+```
+then in your `package.json`:
+```json
+{
+  "scripts": {
+      "build": "./build.sh"
+    }
+}
+```
+which allows you to `npm run build` to compile the project.
+
+This is just an example, of course, make sure that your path is correct.
+
+
 ## Bundling the code
 
 > [!TIP]

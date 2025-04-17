@@ -3,6 +3,7 @@
 > [!TIP]
 > If you encounter any errors in this documentation, please **open an issue!**
 
+### [Migrating from pre-3.26.0](Migration-Guide)
 
 ## spessasynth_lib documentation
 - [Getting started with spessasynth_lib](Getting-Started)

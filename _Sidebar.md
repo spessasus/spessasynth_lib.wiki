@@ -21,4 +21,5 @@
 
 # Info
 ### [spessasynth_core documentation](https://github.com/spessasus/spessasynth_core/wiki)
+### [Migrating from pre-3.26.0](Migration-Guide)
 
