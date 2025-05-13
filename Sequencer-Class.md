@@ -63,10 +63,11 @@ const sequencer = new Sequencer(midiBuffers, synth, options);
   - `binary`: the `ArrayBuffer` representation of the file. It can be mixed up.
   - `altName` - alternative name of the sequence if it doesn't have one. It cn be undefined.
 - `synth` - the synthetizer to use. An instance of the [`Synthetizer` class](../../spessasynth_lib/spessasynth_lib.wiki/Synthetizer-Class.md).
-- `options` - an optional `Object` with options for the sequencer:
+- `options` - an optional `Object` with options for the sequencer (all of them are optional as well as the object itself)
   - `skipToFirstNoteOn` - a `boolean` indicating if the sequencer should skip to the first note on. Defaults to `true`.
   - `autoPlay` - a `boolean` indicating if the first sequence supplied should start playing. Defaults to `true`.
-  - `preservePlaybackState` - a `boolean` indicating if seeking or changing the playback rate will be kept
+  - `preservePlaybackState` - a `boolean` indicating if seeking or changing the playback rate will be kept.
+  - `initialPlaybackRate` - a `number` with the initial playback rate, other than the default 1.0.
   paused instead of resuming. 
   Defaults to `false`.
 
