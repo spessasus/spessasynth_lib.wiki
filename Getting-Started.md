@@ -30,6 +30,8 @@
     * [See this demo live](#see-this-demo-live-4)
       * [offline_audio.html](#offline_audiohtml)
       * [offline_audio.js](#offline_audiojs)
+  * [Showing active voices while playing](#showing-active-voices-while-playing)
+    * [See this demo live](#see-this-demo-live-5)
 <!-- TOC -->
 
 ## Installation
@@ -599,7 +601,12 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
 });
 ```
 
-For more info about writing WAV files, see [writing wave files](Writing-Wave-Files)
+For more info about writing WAV files, see [writing wave files](Writing-Wave-Files).
+
+
+## Showing active voices while playing
+### [See this demo live](https://spessasus.github.io/spessasynth_lib/examples/main_thread_rendering.html)
+This example is complex enough for it to [have its own page](Direct-Audio-Engine-Access).
 
 > [!TIP]
 > Look into the `src/website` folder for the actual examples of `spessasynth_lib` usages.

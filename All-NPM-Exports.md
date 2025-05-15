@@ -9,6 +9,11 @@ This is a (non-exhaustive) list of exports in the NPM package
 - Synthetizer - the Synthetizer module for synthesizing audio with soundbanks.
 - DEFAULT_SYNTH_CONFIG - the default synthesizer configuration.
 
+### Audio Effects
+See [direct synth access](Direct-Audio-Engine-Access) for more information.
+- FancyChorus - the chorus processor that the synthesizer uses
+- getReverbProcessor - automatically sets up a ConvolverNode with the built-in impulse response
+
 ### MIDI
 - MIDIDeviceHandler - a wrapper for WebMIDI API to work with spessasynth_lib.
 - WebMidiLinkHandler - a helper to make the synthesizer Web MIDI Link compatible.
