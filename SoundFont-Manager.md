@@ -44,6 +44,9 @@ await synth.soundfontManager.addNewSoundFont(soundfontBuffer, id, bankOffset = 0
 > [!IMPORTANT]
 > This function is asynchronous.
 
+> [!TIP]
+> Using an existing ID will replace the existing bank in-place.
+
 ### Removing a Soundfont
 
 This function removes a specified soundfont.
