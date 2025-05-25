@@ -170,12 +170,10 @@ sequencer.addOnMetaEvent(callback, id);
 ```
 
 - callback - the function that gets called back, 
- takes a `[number, Uint8Array, number, number]` array.
+ takes a `[MIDIMessage, number]` array.
  That is:
-- - [MIDI Meta Message Status Byte](https://www.recordingblogs.com/wiki/midi-meta-messages)
-- - the message's binary data
+- - The MIDI message object for this message
 - - the track number for this message
-- - the absolute time in MIDI ticks of this message
 - id - `string`, unique identifier for the callback. Can be anything as long as it's unique.
 
 ### addOnTempoChangeEvent
