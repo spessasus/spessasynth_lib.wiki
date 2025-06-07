@@ -3,6 +3,12 @@
 > [!CAUTION]
 > This is for the advanced users only.
 
+> [!IMPORTANT]
+> This demo only runs well in Firefox.
+> Chrome seems to have trouble with AudioBufferSourceNodes.
+> It is recommended
+> to use a simple playback Audio Worklet such as [this one](https://github.com/spessasus/SpessaFont/blob/1b6e034cfefa2f964efc7cba5838a42ee26fcb0f/public/audio_worklet.js).
+
 Sometimes, it is necessary for the script to have direct access to the synthesizer's audio engine for various reasons.
 While one can use `spesasynth_core` directly, this will require implementing the audio effects manually.
 
