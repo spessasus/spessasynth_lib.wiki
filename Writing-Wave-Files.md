@@ -6,7 +6,7 @@ Converts an audio buffer into a fully valid wave file.
 ```js
 const file = audioBufferToWav(audioBuffer, normalizeAudio = true, channelOffset = 0, metadata = {}, loop = undefined);
 ```
-- `audioBuffer` - `AudioBuffer` - the buffer to write.
+- `audioBuffer` - `AudioBuffer` - the buffer to write. Multiple channels are allowed.
 - `normalizeAudio` - optional `boolean` - if true, the gain of the entire song will be adjusted, so the max sample is always 32,767 or min is always -32,768 (whichever is greater). Recommended.
 - `channelOffset` - optional `number` - if the buffer has more than two channels,
 you can specify the channel offset to use.
