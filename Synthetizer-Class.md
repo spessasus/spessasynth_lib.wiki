@@ -123,8 +123,7 @@ Useful
   - `nodesAmount` - `number` - the number of delay nodes (for each channel) and the corresponding oscillators.
   - `defaultDelay` - `number` - the initial delay, in seconds.
   - `delayVariation` - `number` - the difference between delays in the delay nodes.
-  - `stereoDifference` - `number` - the difference of delays between two channels (added to the left channel and
-    subtracted from the right).
+  - `stereoDifference` - `number` - the difference of delays between two channels (added to the right channel).
   - `oscillatorFrequency` - `number` - the initial delay oscillator frequency, in Hz.
   - `oscillatorFrequencyVariation` - `number` - the difference between frequencies of oscillators, in Hz.
   - `oscillatorGain` - `number` - how much the oscillator will alter the delay in delay nodes, in seconds.
