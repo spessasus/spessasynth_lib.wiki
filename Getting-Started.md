@@ -65,7 +65,7 @@ npm install --save spessasynth_lib
 ```
 
 > [!WARNING]
-> I might forget to add a method to the npm's index.js, which results with it not being importable.
+> I might forget to add a method to the npm's index.ts, which results with it not being importable.
 > If that happens, **please open an issue.**
 
 ## Minimal setup

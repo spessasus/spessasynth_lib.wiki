@@ -18,7 +18,7 @@ For example, you can make a basic script for building the project:
 # copy the worklet
 cp node_modules/spessasynth_lib/synthetizer/worklet_processor.min.js --outfile=public/worklet_processor.min.js
 
-esbuild --bundle --minify --sourcemap=linked --platform=browser index.js --outfile=index.min.js
+esbuild --bundle --minify --sourcemap=linked --platform=browser index.ts --outfile=index.min.js
 ```
 then in your `package.json`:
 ```json
