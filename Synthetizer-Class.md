@@ -84,7 +84,7 @@ This is the main module that generates the sound.
 > See [Importing the worklet](Importing-The-Worklet)
 
 ```js
-const synth = new Synthetizer(
+const synth = new WorkletSynthesizer(
     tagetNode,
     soundFontBuffer,
     enableEventSystem(optional),
@@ -146,7 +146,7 @@ worklet: (ctx, name, options) => new AudioWorkletNode(ctx, name, options);
 > Pass `undefined` to `chorusConfig` or `reverbImpulseResponse` to use the defaults.
 
 > [!IMPORTANT]
-> The `effectsConfig` in the snapshot within `startRenderingData` override `synthConfig` if provided.
+> The `synthConfig` in the snapshot within `startRenderingData` override `synthConfig` if provided.
 
 ## isReady
 
@@ -174,7 +174,7 @@ await context.audioWorklet.addModule("worklet_processor.min.js");
 const file = document.getElementById("file_input").files[0];
 const soundfont = await file.arrayBuffer()
 // set up synthetizer
-const synth = new Synthetizer(context.destination, soundfont);
+const synth = new WorkletSynthesizer(context.destination, soundfont);
 ```
 
 # Destruction
@@ -845,7 +845,7 @@ const offline = new OfflineAudioContext({
     length: sampleRate * midi.duration,
     sampleRate: sampleRate
 });
-const synth = new Synthetizer(
+const synth = new WorkletSynthesizer(
     offline.destination,
     soundfont,
     false, // disable event system for faster rendering

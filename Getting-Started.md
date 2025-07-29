@@ -74,7 +74,7 @@ The minimal working setup requires [`Synthetizer` class](Synthetizer-Class) and 
 The setup is initialized as follows:
 ```js
 audioContext.audioWorklet.addModule("path/to/worklet");
-const synth = new Synthetizer(outputNode, soundFontBuffer);
+const synth = new WorkletSynthesizer(outputNode, soundFontBuffer);
 ```
 Make sure to replace `/path/to/worklet/` with one of the paths described [here](Importing-The-Worklet).
 
@@ -146,7 +146,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
             "PATH TO YOUR WORKLET",
             import.meta.url
         )); // add the worklet
-        const synth = new Synthetizer(context.destination, soundFontArrayBuffer); // create the synthetizer
+        const synth = new WorkletSynthesizer(context.destination, soundFontArrayBuffer); // create the synthetizer
         const seq = new Sequencer([{ binary: midiFile }], synth);       // create the sequencer
         seq.play();
     });
@@ -195,7 +195,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
     // create the context and add audio worklet
     const context = new AudioContext();
     await context.audioWorklet.addModule(new URL("PATH TO YOUR WORKLET", import.meta.url));
-    const synth = new Synthetizer(context.destination, soundFontBuffer);     // create the synthetizer
+    const synth = new WorkletSynthesizer(context.destination, soundFontBuffer);     // create the synthetizer
     let seq;
     
     // add an event listener for the file inout
@@ -314,7 +314,7 @@ document.getElementById("soundfont_input").onchange = async e =>
     // create the context and add audio worklet
     const context = new AudioContext();
     await context.audioWorklet.addModule(new URL("PATH TO YOUR WORKLET", import.meta.url));
-    const synth = new Synthetizer(context.destination, soundFontBuffer);     // create the synthesizer
+    const synth = new WorkletSynthesizer(context.destination, soundFontBuffer);     // create the synthesizer
     await synth.isReady;
     // create a 36-key piano
     const piano = document.getElementById("piano");
@@ -420,7 +420,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
     // create the context and add audio worklet
     const context = new AudioContext();
     await context.audioWorklet.addModule(new URL("PATH TO YOUR WORKLET", import.meta.url));
-    const synth = new Synthetizer(context.destination, soundFontArrayBuffer);     // create the synthetizer
+    const synth = new WorkletSynthesizer(context.destination, soundFontArrayBuffer);     // create the synthetizer
     let seq;
     
     // add an event listener for the file inout
@@ -588,7 +588,7 @@ fetch("../soundfonts/GeneralUserGS.sf3").then(async response =>
         
         // Here we disable the event system to as it's unnecessary.
         // Also, we need to pass the parsed MIDI here for the synthesizer to start rendering it
-        const synth = new Synthetizer(context.destination, soundFontArrayBuffer, false, {
+        const synth = new WorkletSynthesizer(context.destination, soundFontArrayBuffer, false, {
             parsedMIDI: parsedMidi,
             snapshot: undefined // this is used to copy the data of another synthesizer, so no need to use it here
         });

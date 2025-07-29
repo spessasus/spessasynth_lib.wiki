@@ -37,7 +37,7 @@ const context = new OfflineAudioContext({
 });
 // remember to add the module!
 await context.audioWorklet.addModule("worklet_processor.min.js");
-const synth = new Synthetizer(
+const synth = new WorkletSynthesizer(
     context.destination, // play directly to output
     soundfontBinary,
     false,
